@@ -1,0 +1,7 @@
+CREATE TABLE Agencies(
+    AgencyNumber INTEGER PRIMARY KEY,
+    Name TEXT NOT NULL,
+    Type TEXT NOT NULL
+);
+
+CREATE TABLE 
